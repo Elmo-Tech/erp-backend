@@ -35,6 +35,15 @@ return [
         ],
     ],
 
+    'groq' => [
+        'key' => env('GROQ_API_KEY'),
+        'model' => env('GROQ_MODEL', 'openai/gpt-oss-120b'),
+        'transcription_model' => env('GROQ_TRANSCRIPTION_MODEL', 'whisper-large-v3-turbo'),
+        'transcription_language' => env('GROQ_TRANSCRIPTION_LANGUAGE', 'ar'),
+        'speech_model' => env('GROQ_SPEECH_MODEL', 'canopylabs/orpheus-arabic-saudi'),
+        'speech_voice' => env('GROQ_SPEECH_VOICE', 'fahad'),
+    ],
+
     'openai' => [
         'key' => env('OPENAI_API_KEY'),
         'model' => env('OPENAI_AGENT_MODEL', 'gpt-4.1-mini'),

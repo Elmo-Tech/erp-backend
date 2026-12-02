@@ -41,6 +41,7 @@ return [
 
     'exposed_headers' => [
         'Authorization',
+        'Retry-After',
     ],
 
     'max_age' => 86400, // 24 hours
